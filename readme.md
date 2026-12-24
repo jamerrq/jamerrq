@@ -1,6 +1,6 @@
 # Jamer José
 
-[![](imgs/desktop_12.webp)](https://github.com/jamerrq/zafon)
+[![](imgs/desktop_13.webp)](https://github.com/jamerrq/zafon)
 
 <div align="center">
 
